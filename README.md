@@ -26,6 +26,7 @@ ondas no Furo das Marinhas...
 - **USAR / DAR:** o verbo, o item da mochila e depois onde ou para quem.
 - Atalhos: **I O P U D L A F S** = Ir, Olhar, Pegar, Usar, Dar, Ler, Abrir, Falar, Sistema; **1 a 8** = itens.
 - **SISTEMA:** salvar (no disquete do link e por senha), carregar, senha, ajuda, sair.
+- Funciona em MSX de 50 Hz e de 60 Hz: o personagem anda na mesma velocidade nos dois.
 
 ## Edição MSX2+ (novidade)
 
@@ -37,9 +38,10 @@ O mesmo jogo, com o que o MSX2+ tem a mais:
 - **Letra própria e estreita**, com todos os acentos dentro do cartucho (a maioria dos MSX2+ é japonesa e não tem á, ç, ã).
   Cabem 42 letras por linha.
 - **Personagem desenhado como imagem** (novo): no estilo das cenas, de perfil, de frente e de costas, andando
-  com 8 quadros. O tamanho segue a perspectiva de cada sala: ele diminui quando vai para o fundo.
+  com 8 quadros. O tamanho segue a perspectiva de cada sala: ele diminui quando vai para o fundo, e passa por
+  trás do saqueador e dos objetos que estão mais perto da câmera.
 
-Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
+A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
 
 ## Arquivos
 
