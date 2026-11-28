@@ -40,6 +40,8 @@ O mesmo jogo, com o que o MSX2+ tem a mais:
 - **Personagem desenhado como imagem** (novo): no estilo das cenas, de perfil, de frente e de costas, andando
   com 8 quadros. O tamanho segue a perspectiva de cada sala: ele diminui quando vai para o fundo, e passa por
   trás do saqueador e dos objetos que estão mais perto da câmera.
+- **Poses de ação** (novo): ele agacha para pegar o que está no chão, estica o braço para pegar, usar ou dar, e
+  fala virado para quem está conversando com ele. E o saqueador levanta o pau quando você tenta passar.
 
 A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
 
