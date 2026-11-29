@@ -44,6 +44,7 @@ este link do WebMSX), deixe no som FM.
 3. Deixe "Audio" em None e rode o jogo. Na abertura, aperte **S**.
 
 A música sai pela saída de áudio do próprio PicoVerse: ligue-a ao amplificador ou à TV.
+Mais detalhes na [referência rápida dos cartuchos](docs/PicoVerse_PicoPlus_Referencia_Rapida.pdf) (PDF).
 
 ## Edição MSX2+ (novidade)
 
@@ -74,6 +75,9 @@ A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. N
   salvar e senha, e dicas — **sem a solução**.
 - [Walkthrough completo](docs/COLHEITA_ZERO_PC_Walkthrough.pdf) (PDF, A4): mapa, itens, todas as soluções, as conversas,
   a rota de 700 pontos e os três finais — **contém a solução do jogo**.
+- [Referência rápida PicoVerse 2040, PicoVerse 2350 e MSX Pico+](docs/PicoVerse_PicoPlus_Referencia_Rapida.pdf)
+  (PDF, A4): os três cartuchos lado a lado, teclas dos menus, cartão microSD, os comandos do WaveGame (porta 92h)
+  e como usar a trilha em WAV do jogo.
 
 ![Beco da Cidade Velha](2_beco_saqueador.png)
 ![Conversa](3_conversa.png)
