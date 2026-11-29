@@ -27,6 +27,7 @@ ondas no Furo das Marinhas...
 - Atalhos: **I O P U D L A F S** = Ir, Olhar, Pegar, Usar, Dar, Ler, Abrir, Falar, Sistema; **1 a 8** = itens.
 - **SISTEMA:** salvar (no disquete do link e por senha), carregar, senha, ajuda, sair.
 - Funciona em MSX de 50 Hz e de 60 Hz: o personagem anda na mesma velocidade nos dois.
+- No Beco, o saqueador levanta o pau quando você tenta passar (nas duas edições).
 
 ## Edição MSX2+ (novidade)
 
@@ -41,7 +42,7 @@ O mesmo jogo, com o que o MSX2+ tem a mais:
   com 8 quadros. O tamanho segue a perspectiva de cada sala: ele diminui quando vai para o fundo, e passa por
   trás do saqueador e dos objetos que estão mais perto da câmera.
 - **Poses de ação** (novo): ele agacha para pegar o que está no chão, estica o braço para pegar, usar ou dar, e
-  fala virado para quem está conversando com ele. E o saqueador levanta o pau quando você tenta passar.
+  fala virado para quem está conversando com ele.
 
 A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
 
