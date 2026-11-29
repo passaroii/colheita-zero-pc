@@ -29,6 +29,14 @@ ondas no Furo das Marinhas...
 - Funciona em MSX de 50 Hz e de 60 Hz: o personagem anda na mesma velocidade nos dois.
 - No Beco, o saqueador levanta o pau quando você tenta passar (nas duas edições).
 
+## Trilha em WAV no cartucho PicoVerse 2350 (novidade)
+
+Quem tem o cartucho **PicoVerse 2350** pode ouvir uma trilha gravada, em WAV, no lugar do som FM: na abertura,
+aperte a tecla **S** (de novo, volta ao FM). Com ela, a abertura, cada região de Belém, a vitória e o fim de jogo
+têm a sua música, tocada pelo próprio cartucho a partir do microSD. As duas edições (MSX2 e MSX2+) já entendem a
+tecla S; o pacote com as músicas para o microSD vem em seguida. Sem o PicoVerse (outro cartucho, emulador, este
+link do WebMSX), deixe no som FM.
+
 ## Edição MSX2+ (novidade)
 
 **[Clique aqui para jogar a edição MSX2+](https://webmsx.org/?MACHINE=MSX2PE&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/COLHEITA_ZERO_PC_2MAIS.rom&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)**
