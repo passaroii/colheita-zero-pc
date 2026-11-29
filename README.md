@@ -51,6 +51,13 @@ A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. N
 - `COLHEITA_ZERO_PC_2MAIS.rom` — edição MSX2+, MegaROM ASCII8 de 512 KB.
 - `CZ_SAVE.DSK` — disquete vazio para salvar a partida (serve para as duas edições).
 
+## Manual e walkthrough
+
+- [Manual do Sobrevivente](docs/COLHEITA_ZERO_PC_Manual.pdf) (PDF, livreto A5): como jogar, controles, verbos, conversas,
+  salvar e senha, e dicas — **sem a solução**.
+- [Walkthrough completo](docs/COLHEITA_ZERO_PC_Walkthrough.pdf) (PDF, A4): mapa, itens, todas as soluções, as conversas,
+  a rota de 700 pontos e os três finais — **contém a solução do jogo**.
+
 ![Beco da Cidade Velha](2_beco_saqueador.png)
 ![Conversa](3_conversa.png)
 ![Vitória](4_vitoria.png)
