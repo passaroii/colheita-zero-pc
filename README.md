@@ -33,9 +33,17 @@ ondas no Furo das Marinhas...
 
 Quem tem o cartucho **PicoVerse 2350** pode ouvir uma trilha gravada, em WAV, no lugar do som FM: na abertura,
 aperte a tecla **S** (de novo, volta ao FM). Com ela, a abertura, cada região de Belém, a vitória e o fim de jogo
-têm a sua música, tocada pelo próprio cartucho a partir do microSD. As duas edições (MSX2 e MSX2+) já entendem a
-tecla S; o pacote com as músicas para o microSD vem em seguida. Sem o PicoVerse (outro cartucho, emulador, este
-link do WebMSX), deixe no som FM.
+têm a sua música, tocada pelo próprio cartucho a partir do microSD. Sem o PicoVerse (outro cartucho, emulador,
+este link do WebMSX), deixe no som FM.
+
+**[Baixe o pacote para o microSD](https://github.com/passaroii/colheita-zero-pc/raw/main/picoverse/COLHEITA_ZERO_PicoVerse.zip)**
+(68 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono) e um `LEIAME.txt`.
+
+1. Copie a pasta `COLHEITA` inteira para o microSD (as ROMs e os WAVs precisam ficar juntos).
+2. No Explorer do PicoVerse, aperte F2, entre na pasta e aperte ENTER na ROM da sua máquina.
+3. Deixe "Audio" em None e rode o jogo. Na abertura, aperte **S**.
+
+A música sai pela saída de áudio do próprio PicoVerse: ligue-a ao amplificador ou à TV.
 
 ## Edição MSX2+ (novidade)
 
