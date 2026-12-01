@@ -29,19 +29,22 @@ ondas no Furo das Marinhas...
 - Funciona em MSX de 50 Hz e de 60 Hz: o personagem anda na mesma velocidade nos dois.
 - No Beco, o saqueador levanta o pau quando você tenta passar (nas duas edições).
 
-## Trilha em WAV no cartucho PicoVerse 2350 (novidade)
+## Trilha em WAV nos cartuchos PicoVerse 2350 e MSX Pico+ (novidade)
 
 Quem tem o cartucho **PicoVerse 2350** pode ouvir uma trilha gravada, em WAV, no lugar do som FM: na abertura,
 aperte a tecla **S** (de novo, volta ao FM). Com ela, a abertura, cada região de Belém, a vitória e o fim de jogo
 têm a sua música, tocada pelo próprio cartucho a partir do microSD. Sem o PicoVerse (outro cartucho, emulador,
 este link do WebMSX), deixe no som FM.
 
+No **MSX Pico+** (software 2.13 ou mais novo), o jogo reconhece o cartucho ao ligar e já começa com a trilha em
+WAV, sem precisar apertar S (a tecla S continua trocando para o FM e de volta). Ainda não testado num Pico+ de verdade.
+
 **[Baixe o pacote para o microSD](https://github.com/passaroii/colheita-zero-pc/raw/main/picoverse/COLHEITA_ZERO_PicoVerse.zip)**
 (68 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono) e um `LEIAME.txt`.
 
 1. Copie a pasta `COLHEITA` inteira para o microSD (as ROMs e os WAVs precisam ficar juntos).
 2. No Explorer do PicoVerse, aperte F2, entre na pasta e aperte ENTER na ROM da sua máquina.
-3. Deixe "Audio" em None e rode o jogo. Na abertura, aperte **S**.
+3. Deixe "Audio" em None e rode o jogo. Na abertura, aperte **S** (no Pico+ a trilha já liga sozinha).
 
 A música sai pela saída de áudio do próprio PicoVerse: ligue-a ao amplificador ou à TV.
 Mais detalhes na [referência rápida dos cartuchos](docs/PicoVerse_PicoPlus_Referencia_Rapida.pdf) (PDF).
