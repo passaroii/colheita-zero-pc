@@ -37,10 +37,13 @@ têm a sua música, tocada pelo próprio cartucho a partir do microSD. Sem o Pic
 este link do WebMSX), deixe no som FM.
 
 No **MSX Pico+** (software 2.13 ou mais novo), o jogo reconhece o cartucho ao ligar e já começa com a trilha em
-WAV, sem precisar apertar S (a tecla S continua trocando para o FM e de volta). Ainda não testado num Pico+ de verdade.
+WAV, sem precisar apertar S (a tecla S continua trocando para o FM e de volta). No Pico+ os **efeitos sonoros** também
+vêm em WAV, tocados por cima da música: pegar um item, erro, acontecimento, fome, tiro, motor do carro, empurrão,
+abrir a lata e arrombar o armário. No PicoVerse 2350 os efeitos continuam no som do MSX. Ainda não testado num
+Pico+ de verdade.
 
 **[Baixe o pacote para o microSD](https://github.com/passaroii/colheita-zero-pc/raw/main/picoverse/COLHEITA_ZERO_PicoVerse.zip)**
-(68 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono) e um `LEIAME.txt`.
+(69 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono), os 9 efeitos do Pico+ e um `LEIAME.txt`.
 
 1. Copie a pasta `COLHEITA` inteira para o microSD (as ROMs e os WAVs precisam ficar juntos).
 2. No Explorer do PicoVerse, aperte F2, entre na pasta e aperte ENTER na ROM da sua máquina.
