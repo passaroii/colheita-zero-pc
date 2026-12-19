@@ -33,24 +33,25 @@ ondas no Furo das Marinhas...
 
 ## Trilha em WAV nos cartuchos PicoVerse 2350 e MSX Pico+ (novidade)
 
-Quem tem o cartucho **PicoVerse 2350** pode ouvir uma trilha gravada, em WAV, no lugar do som FM: na abertura,
-aperte a tecla **S** (de novo, volta ao FM). Com ela, a abertura, cada região de Belém, a vitória e o fim de jogo
-têm a sua música, tocada pelo próprio cartucho a partir do microSD. Sem o PicoVerse (outro cartucho, emulador,
+Quem tem o cartucho **PicoVerse 2350** ou o **MSX Pico+** pode ouvir uma trilha gravada, em WAV, no lugar do som
+FM. Com ela, a abertura, cada região de Belém, a vitória e o fim de jogo têm a sua música, tocada pelo próprio
+cartucho a partir do microSD. Sem o PicoVerse (outro cartucho, emulador,
 os links do webmsx.org), deixe no som FM. Para ouvir a trilha no navegador, veja a seção seguinte.
 
-No **MSX Pico+** (software 2.13 ou mais novo), o jogo reconhece o cartucho ao ligar e já começa com a trilha em
-WAV, sem precisar apertar S (a tecla S continua trocando para o FM e de volta). No Pico+ os **efeitos sonoros** também
-vêm em WAV, tocados por cima da música: pegar um item, erro, acontecimento, fome, tiro, motor do carro, empurrão,
-abrir a lata e arrombar o armário. No PicoVerse 2350 os efeitos continuam no som do MSX. Ainda não testado num
-Pico+ de verdade; as ROMs com a troca de sala rápida (640 KB e 1.152 KB) também ainda não foram testadas no
+No **PicoVerse 2350 com o Explorer 2.65 ou mais novo** e no **MSX Pico+** (software 2.13 ou mais novo), o jogo
+reconhece o cartucho ao ligar e já começa com a trilha em WAV (a tecla **S** troca para o FM e de volta). Neles, os
+**efeitos sonoros** também vêm em WAV, tocados por cima da música: pegar um item, erro, acontecimento, fome, tiro,
+motor do carro, empurrão, abrir a lata e arrombar o armário. Num PicoVerse com Explorer mais antigo, aperte **S** na
+abertura; aí os efeitos continuam no som do MSX. (O reconhecimento no PicoVerse foi feito pelo Cristiano, autor do
+cartucho, no Explorer 2.65, a nosso pedido.) Ainda não testado num Pico+ de verdade; as ROMs com a troca de sala rápida (640 KB e 1.152 KB) também ainda não foram testadas no
 PicoVerse nem no Pico+.
 
 **[Baixe o pacote para o microSD](https://github.com/passaroii/colheita-zero-pc/raw/main/picoverse/COLHEITA_ZERO_PicoVerse.zip)**
-(69 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono), os 9 efeitos do Pico+ e um `LEIAME.txt`.
+(69 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono), os 9 efeitos e um `LEIAME.txt`.
 
 1. Copie a pasta `COLHEITA` inteira para o microSD (as ROMs e os WAVs precisam ficar juntos).
 2. No Explorer do PicoVerse, aperte F2, entre na pasta e aperte ENTER na ROM da sua máquina.
-3. Deixe "Audio" em None e rode o jogo. Na abertura, aperte **S** (no Pico+ a trilha já liga sozinha).
+3. Deixe "Audio" em None e rode o jogo. A trilha liga sozinha (num Explorer anterior ao 2.65, aperte **S** na abertura).
 
 A música sai pela saída de áudio do próprio PicoVerse: ligue-a ao amplificador ou à TV.
 Mais detalhes na [referência rápida dos cartuchos](docs/PicoVerse_PicoPlus_Referencia_Rapida.pdf) (PDF).
