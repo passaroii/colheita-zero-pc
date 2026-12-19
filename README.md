@@ -81,11 +81,28 @@ O mesmo jogo, com o que o MSX2+ tem a mais:
 
 A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
 
+## Edição V9990 (novidade, em teste)
+
+**[Clique aqui para jogar a edição V9990](https://webmsx.org/?MACHINE=MSX2E&PRESETS=V9990&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/COLHEITA_ZERO_PC_V9990.rom&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)**
+
+O mesmo jogo, com a imagem feita pelo chip gráfico **V9990** (cartuchos NEO9990, GFX9000 e Video9000):
+
+- **Cenas com 64 cores por sala**, escolhidas entre 32.768, na largura de 512 pontos.
+- **Personagem desenhado como imagem**, com a perspectiva de cada sala e as poses de ação da edição MSX2+,
+  e o saqueador com o pau.
+- **Troca de sala em cerca de 1,4 segundo**: a arte vai direto do cartucho para o V9990.
+- Som igual ao do cartucho do MSX2 (FM ou PSG, ambiente, temas; trilha em WAV no Pico+ e no PicoVerse 2350).
+
+Precisa de um MSX2 (ou mais novo) com um V9990, e o monitor ligado na saída do V9990. O cartucho é uma MegaROM
+ASCII8 de **2 MB**. Sem o V9990, o cartucho avisa e para. Testado nos emuladores openMSX e WebMSX; ainda não
+testado num NEO9990 ou GFX9000 de verdade.
+
 ## Arquivos
 
 - `COLHEITA_ZERO_PC.rom` — cartucho MegaROM ASCII8 de 384 KB para MSX2.
 - `COLHEITA_ZERO_PC_2MAIS.rom` — edição MSX2+, MegaROM ASCII8 de 512 KB.
-- `CZ_SAVE.DSK` — disquete vazio para salvar a partida (serve para as duas edições).
+- `COLHEITA_ZERO_PC_V9990.rom` — edição V9990, MegaROM ASCII8 de 2 MB.
+- `CZ_SAVE.DSK` — disquete vazio para salvar a partida (serve para as três edições).
 - `webmsx/` — um zip por edição, com o cartucho, as 8 músicas e os 9 efeitos, para o WebMSX File-Hunter.
 
 ## Manual e walkthrough
@@ -102,3 +119,4 @@ A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. N
 ![Conversa](3_conversa.png)
 ![Vitória](4_vitoria.png)
 ![Edição MSX2+](5_msx2mais.png)
+![Edição V9990](6_v9990.png)
