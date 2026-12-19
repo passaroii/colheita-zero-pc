@@ -27,6 +27,8 @@ ondas no Furo das Marinhas...
 - Atalhos: **I O P U D L A F S** = Ir, Olhar, Pegar, Usar, Dar, Ler, Abrir, Falar, Sistema; **1 a 8** = itens.
 - **SISTEMA:** salvar (no disquete do link e por senha), carregar, senha, ajuda, sair.
 - Funciona em MSX de 50 Hz e de 60 Hz: o personagem anda na mesma velocidade nos dois.
+- **Troca de sala mais rápida** (novo): cerca de 1,5 segundo (antes, 2,2). A arte agora vai pronta, sem compactar,
+  dentro do cartucho, que por isso ficou maior (640 KB).
 - No Beco, o saqueador levanta o pau quando você tenta passar (nas duas edições).
 
 ## Trilha em WAV nos cartuchos PicoVerse 2350 e MSX Pico+ (novidade)
@@ -40,7 +42,8 @@ No **MSX Pico+** (software 2.13 ou mais novo), o jogo reconhece o cartucho ao li
 WAV, sem precisar apertar S (a tecla S continua trocando para o FM e de volta). No Pico+ os **efeitos sonoros** também
 vêm em WAV, tocados por cima da música: pegar um item, erro, acontecimento, fome, tiro, motor do carro, empurrão,
 abrir a lata e arrombar o armário. No PicoVerse 2350 os efeitos continuam no som do MSX. Ainda não testado num
-Pico+ de verdade.
+Pico+ de verdade; as ROMs com a troca de sala rápida (640 KB e 1.152 KB) também ainda não foram testadas no
+PicoVerse nem no Pico+.
 
 **[Baixe o pacote para o microSD](https://github.com/passaroii/colheita-zero-pc/raw/main/picoverse/COLHEITA_ZERO_PicoVerse.zip)**
 (69 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono), os 9 efeitos do Pico+ e um `LEIAME.txt`.
@@ -79,7 +82,7 @@ O mesmo jogo, com o que o MSX2+ tem a mais:
 - **Poses de ação** (novo): ele agacha para pegar o que está no chão, estica o braço para pegar, usar ou dar, e
   fala virado para quem está conversando com ele.
 
-A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
+A troca de sala ficou mais rápida (cerca de 1,7 segundo; antes, 3). Precisa de um MSX2+. Num MSX2 o cartucho avisa e para: lá, use `COLHEITA_ZERO_PC.rom`.
 
 ## Edição V9990 (novidade, em teste)
 
@@ -99,8 +102,8 @@ testado num NEO9990 ou GFX9000 de verdade.
 
 ## Arquivos
 
-- `COLHEITA_ZERO_PC.rom` — cartucho MegaROM ASCII8 de 384 KB para MSX2.
-- `COLHEITA_ZERO_PC_2MAIS.rom` — edição MSX2+, MegaROM ASCII8 de 512 KB.
+- `COLHEITA_ZERO_PC.rom` — cartucho MegaROM ASCII8 de 640 KB para MSX2.
+- `COLHEITA_ZERO_PC_2MAIS.rom` — edição MSX2+, MegaROM ASCII8 de 1.152 KB.
 - `COLHEITA_ZERO_PC_V9990.rom` — edição V9990, MegaROM ASCII8 de 2 MB.
 - `CZ_SAVE.DSK` — disquete vazio para salvar a partida (serve para as três edições).
 - `webmsx/` — um zip por edição, com o cartucho, as 8 músicas e os 9 efeitos, para o WebMSX File-Hunter.
