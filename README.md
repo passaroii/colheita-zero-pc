@@ -34,7 +34,7 @@ ondas no Furo das Marinhas...
 Quem tem o cartucho **PicoVerse 2350** pode ouvir uma trilha gravada, em WAV, no lugar do som FM: na abertura,
 aperte a tecla **S** (de novo, volta ao FM). Com ela, a abertura, cada região de Belém, a vitória e o fim de jogo
 têm a sua música, tocada pelo próprio cartucho a partir do microSD. Sem o PicoVerse (outro cartucho, emulador,
-este link do WebMSX), deixe no som FM.
+os links do webmsx.org), deixe no som FM. Para ouvir a trilha no navegador, veja a seção seguinte.
 
 No **MSX Pico+** (software 2.13 ou mais novo), o jogo reconhece o cartucho ao ligar e já começa com a trilha em
 WAV, sem precisar apertar S (a tecla S continua trocando para o FM e de volta). No Pico+ os **efeitos sonoros** também
@@ -51,6 +51,18 @@ Pico+ de verdade.
 
 A música sai pela saída de áudio do próprio PicoVerse: ligue-a ao amplificador ou à TV.
 Mais detalhes na [referência rápida dos cartuchos](docs/PicoVerse_PicoPlus_Referencia_Rapida.pdf) (PDF).
+
+## Jogar no navegador com a trilha em WAV (novidade)
+
+A **edição File-Hunter do WebMSX** imita o som do MSX Pico+. Com ela, o jogo reconhece o "cartucho" sozinho e toca
+a trilha em WAV e os efeitos gravados, como num Pico+ de verdade:
+
+- **[Jogar com a trilha em WAV (MSX2)](https://webmsx.file-hunter.com/?MACHINE=MSX2E&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/webmsx/COLHEITA_ZERO_PC_WebMSX_WAV.zip&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)**
+- **[Jogar com a trilha em WAV (edição MSX2+)](https://webmsx.file-hunter.com/?MACHINE=MSX2PE&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/webmsx/COLHEITA_ZERO_PC_2MAIS_WebMSX_WAV.zip&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)**
+
+Cada link baixa 69 MB (o jogo e as músicas), então pode demorar um pouco para começar. A abertura mostra
+"trilha em WAV do microSD"; a tecla **S** troca para o som FM e de volta. Também dá para baixar o zip da pasta
+`webmsx` e arrastá-lo para a tela do [WebMSX File-Hunter](https://webmsx.file-hunter.com/).
 
 ## Edição MSX2+ (novidade)
 
@@ -74,6 +86,7 @@ A troca de sala ficou mais rápida (cerca de 3 segundos). Precisa de um MSX2+. N
 - `COLHEITA_ZERO_PC.rom` — cartucho MegaROM ASCII8 de 384 KB para MSX2.
 - `COLHEITA_ZERO_PC_2MAIS.rom` — edição MSX2+, MegaROM ASCII8 de 512 KB.
 - `CZ_SAVE.DSK` — disquete vazio para salvar a partida (serve para as duas edições).
+- `webmsx/` — um zip por edição, com o cartucho, as 8 músicas e os 9 efeitos, para o WebMSX File-Hunter.
 
 ## Manual e walkthrough
 
