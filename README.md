@@ -43,17 +43,18 @@ reconhece o cartucho ao ligar e já começa com a trilha em WAV (a tecla **S** t
 **efeitos sonoros** também vêm em WAV, tocados por cima da música: pegar um item, erro, acontecimento, fome, tiro,
 motor do carro, empurrão, abrir a lata e arrombar o armário. Num PicoVerse com Explorer mais antigo, aperte **S** na
 abertura; aí os efeitos continuam no som do MSX. (O reconhecimento no PicoVerse foi feito pelo Cristiano, autor do
-cartucho, no Explorer 2.65, a nosso pedido.) Ainda não testado num Pico+ de verdade; as ROMs com a troca de sala rápida (640 KB e 1.152 KB) também ainda não foram testadas no
-PicoVerse nem no Pico+.
+cartucho, no Explorer 2.65, a nosso pedido.) Ainda não testado num Pico+ de verdade; as ROMs maiores
+(640 KB, 1.152 KB e os 2 MB da edição V9990) também ainda não foram testadas no PicoVerse nem no Pico+.
 
 **[Baixe o pacote para o microSD](https://github.com/passaroii/colheita-zero-pc/raw/main/picoverse/COLHEITA_ZERO_PicoVerse.zip)**
-(69 MB): a pasta `COLHEITA` com as duas ROMs, as 8 músicas (WAV de 48 kHz, mono), os 9 efeitos e um `LEIAME.txt`.
+(70 MB): a pasta `COLHEITA` com as três ROMs (MSX2, MSX2+ e V9990), as 8 músicas (WAV de 48 kHz, mono), os 9 efeitos e um `LEIAME.txt`.
 
 1. Copie a pasta `COLHEITA` inteira para o microSD (as ROMs e os WAVs precisam ficar juntos).
 2. No Explorer do PicoVerse, aperte F2, entre na pasta e aperte ENTER na ROM da sua máquina.
 3. Deixe "Audio" em None e rode o jogo. A trilha liga sozinha (num Explorer anterior ao 2.65, aperte **S** na abertura).
 
 A música sai pela saída de áudio do próprio PicoVerse: ligue-a ao amplificador ou à TV.
+A edição V9990 usa dois cartuchos: o do jogo num slot e o do V9990 no outro.
 Mais detalhes na [referência rápida dos cartuchos](docs/PicoVerse_PicoPlus_Referencia_Rapida.pdf) (PDF).
 
 ## Jogar no navegador com a trilha em WAV (novidade)
@@ -63,6 +64,7 @@ a trilha em WAV e os efeitos gravados, como num Pico+ de verdade:
 
 - **[Jogar com a trilha em WAV (MSX2)](https://webmsx.file-hunter.com/?MACHINE=MSX2E&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/webmsx/COLHEITA_ZERO_PC_WebMSX_WAV.zip&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)**
 - **[Jogar com a trilha em WAV (edição MSX2+)](https://webmsx.file-hunter.com/?MACHINE=MSX2PE&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/webmsx/COLHEITA_ZERO_PC_2MAIS_WebMSX_WAV.zip&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)**
+- **[Jogar com a trilha em WAV (edição V9990)](https://webmsx.file-hunter.com/?MACHINE=MSX2E&PRESETS=V9990&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/webmsx/COLHEITA_ZERO_PC_V9990_WebMSX_WAV.zip&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)** (novo)
 
 Cada link baixa 69 MB (o jogo e as músicas), então pode demorar um pouco para começar. A abertura mostra
 "trilha em WAV do microSD"; a tecla **S** troca para o som FM e de volta. Também dá para baixar o zip da pasta
@@ -96,6 +98,7 @@ O mesmo jogo, com a imagem feita pelo chip gráfico **V9990** (cartuchos NEO9990
   e o saqueador com o pau.
 - **Troca de sala em cerca de 1,4 segundo**: a arte vai direto do cartucho para o V9990.
 - Som igual ao do cartucho do MSX2 (FM ou PSG, ambiente, temas; trilha em WAV no Pico+ e no PicoVerse 2350).
+  **[Jogar no navegador com a trilha em WAV](https://webmsx.file-hunter.com/?MACHINE=MSX2E&PRESETS=V9990&MOUSE_MODE=1&ROM=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/webmsx/COLHEITA_ZERO_PC_V9990_WebMSX_WAV.zip&DISK=https://raw.githubusercontent.com/passaroii/colheita-zero-pc/main/CZ_SAVE.DSK)** (novo).
 
 Precisa de um MSX2 (ou mais novo) com um V9990, e o monitor ligado na saída do V9990. O cartucho é uma MegaROM
 ASCII8 de **2 MB**. Sem o V9990, o cartucho avisa e para. Testado nos emuladores openMSX e WebMSX; ainda não
