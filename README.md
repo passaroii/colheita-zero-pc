@@ -112,8 +112,10 @@ testado num NEO9990 ou GFX9000 de verdade.
 - `CZ_SAVE.DSK` — disquete vazio para salvar a partida (serve para as três edições).
 - `webmsx/` — um zip por edição, com o cartucho, as 8 músicas e os 9 efeitos, para o WebMSX File-Hunter.
 
-## Manual e walkthrough
+## Manual, tutorial e walkthrough
 
+- [Como jogar num MSX de verdade](docs/COLHEITA_ZERO_Tutorial_MSX_Real.pdf) (PDF, A4, 6 páginas): o que baixar, onde pôr cada
+  arquivo (PicoVerse 2350, MSX Pico+, outros cartuchos, V9990, Gotek ou disquete), como salvar e o que fazer se algo der errado.
 - [Manual do Sobrevivente](docs/COLHEITA_ZERO_PC_Manual.pdf) (PDF, livreto A5): como jogar, controles, verbos, conversas,
   salvar e senha, e dicas — **sem a solução**.
 - [Walkthrough completo](docs/COLHEITA_ZERO_PC_Walkthrough.pdf) (PDF, A4): mapa, itens, todas as soluções, as conversas,
